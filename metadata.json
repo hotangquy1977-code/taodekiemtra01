@@ -1,0 +1,8 @@
+{
+  "name": "Gia Sư Tiếng Anh 10",
+  "description": "Hệ thống ôn luyện & thi thử chuẩn cấu trúc Bộ Giáo dục môn Tiếng Anh lớp 10 - Global Success.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
